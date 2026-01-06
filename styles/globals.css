@@ -525,7 +525,7 @@
   }
 }
 :root {
-  --background: #ffffff;
+  --background: #bbcfe3;
   --foreground: #171717;
 }
 @media (prefers-color-scheme: dark) {
